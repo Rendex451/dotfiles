@@ -41,6 +41,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
     hl.exec_cmd("awww-daemon")
     hl.exec_cmd("nm-applet")
+    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
     hl.exec_cmd("awww img ~/.config/hypr/current_background.jpg")
 end)
 
@@ -126,6 +127,7 @@ hl.config({
     input = {
         kb_layout  = "us,ru",
         kb_options = "grp:win_space_toggle",
+        repeat_delay = 450,
 
         -- touchpad
         touchpad = {
@@ -188,6 +190,7 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("firefox"))
 hl.bind(mainMod .. " + SHIFT + G", hl.dsp.exec_cmd("google-chrome-stable"))
 hl.bind(mainMod .. " + SHIFT + A", hl.dsp.exec_cmd("env QT_QPA_PLATFORM=xcb AmneziaVPN"))
 hl.bind(mainMod .. " + SHIFT + Z", hl.dsp.exec_cmd("zeditor"))
+hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("happ"))
 
 -- Move focus
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))

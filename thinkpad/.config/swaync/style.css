@@ -1,206 +1,108 @@
-@define-color base00 #282a36;
-@define-color base01 #44475a;
-@define-color base02 #6272a4;
-@define-color base03 #8a94b3;
+/* Общая палитра hypr-theme */
+@import "../waybar/colors.css";
 
-@define-color base04 #f8f8f2;
-@define-color base05 #f8f8f2;
-@define-color base06 #f8f8f2;
-@define-color base07 #ffffff;
+@define-color critical #fb4934;
+@define-color time_text mix(@text_main, @module_bg, 0.25);
 
-@define-color base08 #ff5555;
-@define-color base09 #ffb86c;
-@define-color base0A #f1fa8c;
-@define-color base0B #50fa7b;
-
-@define-color base0C #8be9fd;
-@define-color base0D #bd93f9;
-@define-color base0E #ff79c6;
-@define-color base0F #ffb86c;
+:root {
+  --cc-bg: @bar_bg;
+  --noti-border-color: @module_border;
+  --noti-bg-darker: @module_bg;
+  --noti-bg-hover: @tooltip_bg;
+  --noti-bg-focus: @border_light;
+  --noti-close-bg: @tooltip_bg;
+  --noti-close-bg-hover: @accent;
+  --text-color: @text_main;
+  --text-color-disabled: @time_text;
+  --bg-selected: @accent;
+  --border-radius: 14px;
+  --font-size-summary: 14px;
+  --font-size-body: 13px;
+  --notification-shadow: none;
+  --mpris-album-art-icon-size: 96px;
+  --mpris-album-art-overlay: alpha(@module_bg, 0.8);
+  --mpris-button-hover: @border_light;
+}
 
 * {
-    font-family: "Noto Sans";
-    font-size: 10pt;
-}
-progress,
-progressbar,
-trough {
-  border: 1px solid @base0D;
-}
-
-trough {
-  background: @base01;
-}
-
-.notification.low,
-.notification.normal {
-  border: 1px solid @base0D;
-}
-
-.notification.low progress,
-.notification.normal progress {
-  background: @base0F;
-}
-
-.notification.critical {
-  border: 1px solid @base08;
-}
-
-.notification.critical progress {
-  background: @base08;
-}
-
-.summary {
-  color: @base05;
-}
-
-.body {
-  color: @base06;
-}
-
-.time {
-  color: @base06;
-}
-
-.notification-action {
-  color: @base05;
-  background: @base01;
-  border: 1px solid @base0D;
-}
-
-.notification-action:hover {
-  background: @base01;
-  color: @base05;
-}
-
-.notification-action:active {
-  background: @base0F;
-  color: @base05;
-}
-
-.close-button {
-  color: @base02;
-  background: @base08;
-}
-
-.close-button:hover {
-  background: lighter(@base08);
-  color: lighter(@base02);
-}
-
-.close-button:active {
-  background: @base08;
-  color: @base00;
-}
-
-.notification-content {
-  background: @base00;
-  border: 1px solid @base0D;
-}
-
-.floating-notifications.background .notification-row .notification-background {
-  background: transparent;
-  color: @base05;
-}
-
-.notification-group .notification-group-buttons,
-.notification-group .notification-group-headers {
-  color: @base05;
-}
-
-.notification-group .notification-group-headers .notification-group-icon {
-  color: @base05;
-}
-
-.notification-group .notification-group-headers .notification-group-header {
-  color: @base05;
-}
-
-.notification-group.collapsed .notification-row .notification {
-  background: @base01;
-}
-
-.notification-group.collapsed:hover
-  .notification-row:not(:only-child)
-  .notification {
-  background: @base01;
+  font-family: "JetBrainsMono Nerd Font", "Inter", sans-serif;
+  font-size: 13px;
 }
 
 .control-center {
-  background: @base00;
-  border: 1px solid @base0D;
-  color: @base05;
+  background: @bar_bg;
+  border: 1px solid @module_border;
+  border-radius: 20px;
+  color: @text_main;
 }
 
-.control-center .notification-row .notification-background {
-  background: @base00;
-  color: @base05;
+.notification-row .notification-background .notification,
+.notification-group.collapsed .notification-row .notification {
+  background: @module_bg;
+  border: 1px solid @module_border;
 }
 
-.control-center .notification-row .notification-background:hover {
-  background: @base00;
-  color: @base05;
+.notification-row .notification-background .notification.normal {
+  border-color: @accent;
 }
 
-.control-center .notification-row .notification-background:active {
-  background: @base0F;
-  color: @base05;
+.notification-row .notification-background .notification.critical {
+  border-color: @critical;
 }
 
-.widget-title {
-  color: @base05;
-  margin: 0.5rem;
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .time {
+  color: @time_text;
+  font-size: 12px;
+  font-weight: normal;
 }
 
-.widget-title > button {
-  background: @base01;
-  border: 1px solid @base0D;
-  color: @base05;
+.notification progressbar trough {
+  background: @module_border;
+  border: none;
 }
 
-.widget-title > button:hover {
-  background: @base01;
+.notification progressbar progress {
+  background: @accent;
+  border: none;
 }
 
-.widget-dnd {
-  color: @base05;
+.notification.critical progressbar progress {
+  background: @critical;
 }
 
-.widget-dnd > switch {
-  background: @base01;
-  border: 1px solid @base0D;
-}
-
-.widget-dnd > switch:hover {
-  background: @base01;
-}
-
-.widget-dnd > switch:checked {
-  background: @base0F;
-}
-
-.widget-dnd > switch slider {
-  background: @base06;
-}
-
-.widget-mpris {
-  color: @base05;
-}
-
+.notification-action > button,
+.inline-reply .inline-reply-button,
+.widget-title > button,
+.widget-inhibitors > button,
+.widget-dnd switch,
 .widget-mpris .widget-mpris-player {
-  background: @base01;
-  border: 1px solid @base0D;
+  background: @tooltip_bg;
+  border: 1px solid @module_border;
+  color: @text_main;
 }
 
-.widget-mpris .widget-mpris-player button:hover {
-  background: @base01;
+.notification-action > button:hover,
+.inline-reply .inline-reply-button:not(:disabled):hover,
+.widget-title > button:hover,
+.widget-inhibitors > button:hover,
+.widget-dnd switch:hover {
+  border-color: @accent;
 }
 
-.widget-mpris .widget-mpris-player > box > button {
-  border: 1px solid @base0D;
+.notification-action > button:active,
+.inline-reply .inline-reply-button:active,
+.widget-title > button:active,
+.widget-inhibitors > button:active,
+.widget-dnd switch:checked,
+.close-button:hover {
+  background: @accent;
+  color: @accent_text;
 }
 
-.widget-mpris .widget-mpris-player > box > button:hover {
-  background: @base01;
-  border: 1px solid @base0D;
+.widget-dnd switch slider {
+  background: @text_main;
+}
+
+.widget-dnd switch:checked slider {
+  background: @accent_text;
 }

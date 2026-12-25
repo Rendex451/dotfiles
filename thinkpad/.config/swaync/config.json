@@ -1,6 +1,5 @@
 {
   "control-center-layer": "overlay",
-  "control-center-radius": 1,
   "cssPriority": "user",
   "fit-to-screen": true,
   "layer": "overlay",
@@ -16,10 +15,6 @@
   "widget-config": {
     "dnd": {
       "text": "Do Not Disturb"
-    },
-    "mpris": {
-      "blur": true,
-      "image-size": 96
     },
     "title": {
       "button-text": "Clear All",
