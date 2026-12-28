@@ -1,0 +1,199 @@
+# ThinkPad • Noctalia 5.8
+# Оформление остаётся постоянным при смене обоев.
+[theme]
+source = "custom"
+custom_palette = "GruvboxAqua"
+mode = "dark"
+sync_color_scheme = false
+
+[theme.templates]
+enable_builtin_templates = false
+enable_community_templates = false
+
+[shell]
+setup_wizard_enabled = false
+font_family = "Inter"
+polkit_agent = true
+clipboard_enabled = true
+corner_radius_scale = 0.85
+button_borders = false
+card_borders = false
+popup_borders = false
+niri_overview_close_on_launch_enabled = true
+
+[shell.animation]
+enabled = true
+speed = 1.5
+
+[shell.panel]
+borders = false
+floating_offset = 10
+control_center_placement = "floating"
+control_center_position = "top_right"
+launcher_placement = "floating"
+launcher_position = "center"
+session_placement = "floating"
+session_position = "center"
+
+[shell.launcher]
+search_position = "top"
+width = 680
+show_icons = true
+colorize_icons = false
+
+[shell.session]
+grid = true
+grid_columns = 3
+
+# Одинаковое быстрое затухание при блокировке и разблокировке.
+[lockscreen]
+transition = ["fade"]
+transition_duration = 200.0
+
+[dock]
+enabled = false
+
+# Панель во всю ширину. Место под неё резервирует сама оболочка.
+[bar]
+order = ["default"]
+
+[bar.default]
+enabled = true
+position = "top"
+thickness = 36
+margin_ends = 0
+margin_edge = 0
+margin_opposite_edge = 0
+padding = 12
+widget_spacing = 11
+scale = 1.15
+radius = 0
+radius_top_left = 0
+radius_top_right = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+concave_edge_corners = false
+reserve_space = true
+shadow = false
+compositor_blur = false
+background_opacity = 1.0
+capsule = false
+start = ["launcher", "workspaces", "divider", "taskbar", "tray"]
+center = ["clock"]
+end = ["network", "keyboard_layout", "volume", "battery", "notifications", "session"]
+
+# Слева — меню, столы, открытые окна и системный трей.
+[widget.launcher]
+type = "launcher"
+glyph = "layout-grid"
+color = "primary"
+
+[widget.workspaces]
+type = "workspaces"
+style = "focus_hint"
+show_labels = false
+show_icons = false
+pill_scale = 0.75
+active_pill_size = 2.5
+focused_color = "#8ec07c"
+occupied_color = "#bdae93"
+empty_color = "#665c54"
+urgent_color = "#fb4934"
+
+[widget.divider]
+type = "text"
+text = "│"
+color = "#665c54"
+
+[widget.taskbar]
+type = "taskbar"
+# Только открытые окна со всех рабочих столов и мониторов.
+pinned = []
+only_active_workspace = false
+show_all_outputs = true
+show_running = true
+show_active_indicator = true
+active_indicator_color = "primary"
+colorize_icons = false
+prefer_symbolic_icons = false
+show_window_title = false
+group_by_workspace = false
+group_single_icon_per_app = true
+item_spacing = 12
+icon_scale = 1.2
+
+# Фоновые приложения с иконками в трее, включая неактивные.
+[widget.tray]
+type = "tray"
+drawer = false
+peek = false
+hide_passive = false
+
+# По центру — дата и время.
+[widget.clock]
+type = "clock"
+format = "{:%d %b · %H:%M}"
+
+# Справа — системные индикаторы, история уведомлений и питание.
+[widget.network]
+type = "network"
+show_label = false
+
+[widget.keyboard_layout]
+type = "keyboard_layout"
+display = "short"
+show_glyph = false
+show_label = true
+hide_when_single_layout = false
+peek = false
+
+[shell.keyboard_layout.custom_labels]
+"English (US)" = "EN"
+"Russian" = "RU"
+
+[widget.volume]
+type = "volume"
+device = "output"
+show_glyph = true
+show_label = true
+peek = false
+
+[widget.battery]
+type = "battery"
+display_mode = "glyph"
+show_label = true
+label_content = "percent"
+hide_when_plugged = false
+hide_when_full = false
+peek = false
+color = "#b8d983"
+warning_color = "#fabd2f"
+
+# Super+G открывает быстрые настройки, Super+C открывает историю.
+[control_center]
+width = 600
+sidebar = "compact"
+show_shortcut_labels = true
+
+[[control_center.shortcuts]]
+type = "wifi"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "nightlight"
+
+[[control_center.shortcuts]]
+type = "notification"
+
+[notification]
+enable_daemon = true
+position = "top_right"
+offset_x = 10
+offset_y = 10
+width = 360
+max_visible = 4
+background_opacity = 1.0
+keep_dismissed_in_history = true
+group_by_app = true

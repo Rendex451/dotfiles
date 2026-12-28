@@ -1,0 +1,17 @@
+{
+  "name": "gruvbox_dark",
+  "wallpaper": "~/.config/hypr-theme/wallpapers/gruvbox-dark.jpg",
+  "alacritty_theme": "gruvbox_dark",
+  "gtk_theme": "Gruvbox-Dark-B",
+  "kvantum_theme": "Gruvbox",
+  "nvim_theme": "gruvbox",
+  "background_style": "dark", 
+  "colors": {
+    "background": "282828",
+    "foreground": "ebdbb2",
+    "accent": "fe8019",
+    "border_active": "fe8019",
+    "border_inactive": "504945",
+    "black": "3c3836"
+  }
+}

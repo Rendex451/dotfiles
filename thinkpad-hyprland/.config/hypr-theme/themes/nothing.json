@@ -1,0 +1,17 @@
+{
+  "name": "nothing",
+  "wallpaper": "~/.config/hypr-theme/wallpapers/nothing.jpg",
+  "alacritty_theme": "carbonfox",
+  "gtk_theme": "Adwaita-dark",
+  "kvantum_theme": "KvFlatDark",
+  "nvim_theme": "carbonfox",
+  "background_style": "dark", 
+  "colors": {
+    "background": "000000",
+    "foreground": "ffffff",
+    "accent": "ff2d2d",
+    "border_active": "ff2d2d",
+    "border_inactive": "262626",
+    "black": "1a1a1a"
+  }
+}

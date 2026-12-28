@@ -1,0 +1,16 @@
+{
+  "asyncomplete-buffer.vim": { "branch": "master", "commit": "a7afcf4f1f0ee8beaec4b3a20d814160ab097d8d" },
+  "asyncomplete-file.vim": { "branch": "master", "commit": "770772daf1ff6ae29193bed02f8a7907913415d3" },
+  "asyncomplete-lsp.vim": { "branch": "master", "commit": "7cf65e7661a6047f02bd1848ad30581d040896e5" },
+  "asyncomplete.vim": { "branch": "master", "commit": "17b654a87a834d4e835fb7467e562b4421ad9310" },
+  "gruvbox.nvim": { "branch": "main", "commit": "154eb5ff5b96d0641307113fa385eaf0d36d9796" },
+  "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
+  "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
+  "nvim-tree.lua": { "branch": "master", "commit": "355bcc85a48f45b3e728219f10b880d569928965" },
+  "nvim-web-devicons": { "branch": "master", "commit": "ec309a0eaff6ea967e58c275996155ab5c16938d" },
+  "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
+  "telescope.nvim": { "branch": "master", "commit": "40aedd8a68c78a656a10a8d62d80c54af59420fb" },
+  "vim-go": { "branch": "master", "commit": "47694979496d4bf2e90ce75d95f1dec3f41cbefb" },
+  "vim-lsp": { "branch": "master", "commit": "81481196aa69036d6cdf96cd9374d4827a708ba4" },
+  "vim-lsp-settings": { "branch": "master", "commit": "adbd9698b7cd417d76038487fc9158208c1e8566" }
+}

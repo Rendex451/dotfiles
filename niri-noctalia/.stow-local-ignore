@@ -1,0 +1,8 @@
+^README\.md$
+^\.stow-local-ignore$
+^\.git$
+^\.agents$
+^\.aws$
+^\.codex$
+
+.*\.bak$
