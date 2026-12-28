@@ -15,7 +15,7 @@ output "eDP-1" {
 output "Microstep MSI G244F E2 BB4H344400009" {
     mode "1920x1080@120.000"
     scale 1
-    position x=0 y=-1080
+    position x=1920 y=0
 }
 
 // Имена сохраняют номера при отключении HDMI и перестановке столов.
